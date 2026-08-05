@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olivka Sticker | 3D-стикеры из эпоксидной смолы</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #fafafa;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            color: #fff;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: #111;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 600px;
+            margin: 0 auto 40px;
+            color: #555;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background-color: #8c9e5e;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #72834b;
+        }
+
+        .features, .b2b-section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .features h2, .b2b-section h2 {
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .b2b-section {
+            background-color: #fff;
+        }
+
+        footer {
+            background-color: #1a1a1a;
+            color: #fff;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        footer a {
+            color: #8c9e5e;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 600;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-phone {
+            font-size: 20px;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Olivka Sticker</div>
+        <a href="https://t.me/+789991006122" target="_blank" class="btn" style="padding: 10px 20px;">Написать нам</a>
+    </header>
+
+    <section class="hero">
+        <h1>Объемные 3D-стикеры для твоего стиля и бизнеса</h1>
+        <p>Яркая печать, прочная эпоксидная смола и индивидуальный дизайн. От 50 штук до крупных корпоративных партий.</p>
+        <a href="https://www.instagram.com/olivka.tm/" target="_blank" class="btn">Перейти в магазин</a>
+    </section>
+
+    <section class="features">
+        <h2>Почему выбирают наши стикеры?</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Долговечность</h3>
+                <p>Не выцветают на солнце, не боятся воды и механических повреждений.</p>
+            </div>
+            <div class="card">
+                <h3>Любая форма</h3>
+                <p>Плоттерная резка позволяет создавать наклейки любой сложности по вашему контуру.</p>
+            </div>
+            <div class="card">
+                <h3>Собственное производство</h3>
+                <p>Прямой контроль качества на каждом этапе печати и заливки.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="b2b-section">
+        <h2>Корпоративным клиентам</h2>
+        <p style="max-width: 700px; margin: 0 auto 40px; color: #555;">
+            Брендирование для автосалонов, застройщиков, организаторов мероприятий и розничных точек. Мерч, который клиенты захотят наклеить на свой телефон или ноутбук.
+        </p>
+        <div class="grid">
+            <div class="card">Специальные оптовые цены</div>
+            <div class="card">Помощь с векторными макетами</div>
+            <div class="card">Доставка по всей России из г. Киров</div>
+        </div>
+    </section>
+
+    <footer id="contacts">
+        <h2>Свяжитесь с нами</h2>
+        <div class="contact-phone">Тел: <a href="tel:+789991006122" style="color: #fff; text-decoration: none;">8 (999) 100-61-22</a></div>
+        <p style="margin-bottom: 30px;">
+            <a href="https://t.me/+789991006122" target="_blank">Telegram</a> | 
+            <a href="https://vk.ru/club226612357" target="_blank">ВКонтакте</a> | 
+            <a href="https://www.instagram.com/olivka.tm/" target="_blank">Instagram</a>
+        </p>
+        <p style="font-size: 14px; color: #777;">&copy; 2026 Olivka Sticker. г. Киров.</p>
+    </footer>
+
+</body>
+</html>
